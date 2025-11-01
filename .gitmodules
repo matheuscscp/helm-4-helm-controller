@@ -1,0 +1,16 @@
+[submodule "helm-controller"]
+	path = helm-controller
+	url = https://github.com/fluxcd/helm-controller
+[submodule "helm-3"]
+	path = helm-3
+	url = https://github.com/helm/helm
+[submodule "helm-4"]
+	path = helm-4
+	url = https://github.com/helm/helm
+	branch = main
+[submodule "source-controller"]
+	path = source-controller
+	url = https://github.com/fluxcd/source-controller
+[submodule "pkg"]
+	path = pkg
+	url = https://github.com/fluxcd/pkg
