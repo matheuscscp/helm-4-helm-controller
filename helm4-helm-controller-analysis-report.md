@@ -6,6 +6,34 @@
 
 ---
 
+## ⚠️ CRITICAL WARNING: THIS REPORT CONTAINS MAJOR ERRORS
+
+**Date Updated:** November 3, 2025
+**Status:** SUPERSEDED BY CORRECTIONS DOCUMENT
+
+This analysis contains **fundamental errors** that invalidate key findings. The most critical mistake was confusing **optional linting validation** with **enforced runtime validation**.
+
+### Major Errors Identified
+
+1. **Chart API v3 Support**: This report incorrectly claims v3 charts are production-ready. **ACTUAL**: Helm 4 actions explicitly reject v3 charts at runtime.
+2. **SemVer Validation**: This report claims v3 uses strict SemVer validation. **ACTUAL**: Both v2 and v3 use lenient validation at runtime.
+3. **API Version Enforcement**: This report claims v3 rejects v1/v2 apiVersions. **ACTUAL**: Only linting rejects them; runtime uses apiVersion for routing only.
+4. **Metadata Validation**: This report claims v3 has stricter validation. **ACTUAL**: v2 and v3 have identical runtime validation.
+
+### Required Action
+
+**READ THE CORRECTIONS DOCUMENT FIRST**: `CRITICAL-CORRECTIONS-helm4-analysis.md`
+
+The corrections document provides:
+- Detailed explanation of each error
+- Corrected analysis with code evidence
+- Revised recommendations and timeline
+- Simpler migration path (3-4 months vs 6-9 months originally estimated)
+
+**DO NOT** use this report for planning or decision-making without reading the corrections.
+
+---
+
 ## Table of Contents
 
 1. [Executive Summary](#executive-summary)
